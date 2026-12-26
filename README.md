@@ -1,22 +1,32 @@
-# MineDock
+# MineDock 0.6.0
 
-MineDock is a Windows desktop app for managing local Minecraft Java Edition servers. Its interface is in Ukrainian.
+MineDock is a Windows x64 app for local Minecraft Java Edition servers. The app and website are available in Ukrainian, English and Polish.
 
-## What it does
+[Project website](https://makar451.github.io/MineDock/) · [Release notes](https://github.com/makar451/MineDock/releases/tag/v0.6.0)
 
-- Organizes local servers and imports modpacks from local CurseForge profiles.
-- Starts and stops server processes, displays the console and manages backups.
-- Previews changes to Minecraft, the loader and installed mods before creating a separate test copy.
-- Checks for required libraries, reports conflicts and verifies downloaded files against published checksums.
+## Download for Windows
 
-## How the optional CurseForge integration works
+- [Windows installer](https://github.com/makar451/MineDock/releases/download/v0.6.0/MineDock-Setup-0.6.0.exe) installs MineDock and adds a shortcut.
+- [Portable ZIP](https://github.com/makar451/MineDock/releases/download/v0.6.0/MineDock-Portable-0.6.0-x64.zip) contains the app. Extract the entire archive before opening `MineDock.exe`.
+- [SHA-256 checksums](https://github.com/makar451/MineDock/releases/download/v0.6.0/SHA256SUMS-0.6.0.txt) let you check a download against the published release.
 
-A server owner can request a catalog search or a compatibility check. The proposed integration uses file fingerprints to identify installed mods and requests release metadata for the selected Minecraft version and loader. The preview shows the required dependencies before the owner approves installation.
+This build has no publisher signature. Windows may display a warning. Check that your download came from this repository's release. From your Downloads folder in PowerShell, calculate its SHA-256 and compare the result with the corresponding entry in the checksum file.
 
-MineDock uses provider download links, observes author distribution restrictions and links to the original projects. It does not operate a mod mirror. The local app protects the API key using Windows encryption. Modrinth is also supported.
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\MineDock-Setup-0.6.0.exe
+```
 
-## About this repository
+## Get started
 
-This repository hosts the project website and documentation. The desktop application's source code is private. The site is a static HTML page with an embedded logo and no analytics.
+1. Choose local folders for servers and backups. Add an existing server, import a local CurseForge profile or create a new server. A compatible version of Java is required.
+2. Use the library to manage server processes, read console output and copy the active connection address. Friends connecting over the internet need access to the game port.
+3. Back up your world before changing its game version or mods. Use a separate test copy to review changes, try a loader update and check that players can join.
+4. With Chunky installed, generate terrain in advance. After stopping the server, export the surface map as JourneyMap 6 daytime tiles or browse the map offline.
 
-MineDock is independent of Mojang, Microsoft, CurseForge and Modrinth.
+## Catalogs and local data
+
+The app asks before checking installed file fingerprints against Modrinth and optionally CurseForge. Review the listed dependencies and versions before installation. Some mods require manual downloads. Catalog metadata alone cannot guarantee a successful server launch. Downloads use provider links and respect author distribution restrictions.
+
+This repository hosts the static website, documentation and release downloads. The desktop application's source code is private. The website has no analytics or third-party scripts. It uses the browser’s language preferences and saves an explicit language choice locally. The artwork and Manrope font are embedded in `index.html`, along with the font's SIL Open Font License.
+
+MineDock is an independent project unaffiliated with Mojang, Microsoft, Modrinth or CurseForge.
