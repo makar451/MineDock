@@ -1,22 +1,26 @@
-# MineDock 0.6.0
+# MineDock 0.6.1
 
 MineDock is a Windows x64 app for local Minecraft Java Edition servers. The app and website are available in Ukrainian, English and Polish.
 
-[Project website](https://makar451.github.io/MineDock/) · [Release notes](https://github.com/makar451/MineDock/releases/tag/v0.6.0)
+[Project website](https://makar451.github.io/MineDock/) · [Release notes](https://github.com/makar451/MineDock/releases/tag/v0.6.1)
 
 ## Download for Windows
 
-- [Windows installer](https://github.com/makar451/MineDock/releases/download/v0.6.0/MineDock-Setup-0.6.0.exe) installs MineDock and adds a shortcut.
-- [Portable ZIP](https://github.com/makar451/MineDock/releases/download/v0.6.0/MineDock-Portable-0.6.0-x64.zip) contains the app. Extract the entire archive before opening `MineDock.exe`.
-- [SHA-256 checksums](https://github.com/makar451/MineDock/releases/download/v0.6.0/SHA256SUMS-0.6.0.txt) let you check a download against the published release.
+- [Windows installer](https://github.com/makar451/MineDock/releases/download/v0.6.1/MineDock-Setup-0.6.1.exe) installs MineDock and adds a shortcut.
+- [Portable ZIP](https://github.com/makar451/MineDock/releases/download/v0.6.1/MineDock-Portable-0.6.1-x64.zip) contains the app. Extract the entire archive before opening `MineDock.exe`.
+- [SHA-256 checksums](https://github.com/makar451/MineDock/releases/download/v0.6.1/SHA256SUMS-0.6.1.txt) let you check a download against the published release.
 
 This build has no publisher signature. Windows may display a warning. Check that your download came from this repository's release. From your Downloads folder in PowerShell, calculate its SHA-256 and compare the result with the corresponding entry in the checksum file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\MineDock-Setup-0.6.0.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\MineDock-Setup-0.6.1.exe
 ```
 
 ## Get started
+
+[Read the guide in Ukrainian, English or Polish](https://makar451.github.io/MineDock/guide.html). The app also includes an offline **Guide**.
+
+Each new profile starts with an empty server library, a blank external address and no preset list of ports. The game port is selected locally when needed. The first server defaults to local access. Updating an existing profile preserves the user’s own library and network preferences. No worlds, server packs or API keys from the publisher are included.
 
 1. Choose local folders for servers and backups. Add an existing server, import a local CurseForge profile or create a new server. A compatible version of Java is required.
 2. Use the library to manage server processes, read console output and copy the active connection address. Friends connecting over the internet need access to the game port.
