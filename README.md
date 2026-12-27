@@ -1,20 +1,24 @@
-# MineDock 0.6.2
+# MineDock 0.6.3
 
 MineDock is a Windows x64 app for local Minecraft Java Edition servers. The app and website are available in Ukrainian, English and Polish.
 
-[Project website](https://makar451.github.io/MineDock/) · [Release notes](https://github.com/makar451/MineDock/releases/tag/v0.6.2)
+[Project website](https://makar451.github.io/MineDock/) · [Release notes](https://github.com/makar451/MineDock/releases/tag/v0.6.3)
 
 ## Download for Windows
 
-- [Windows installer](https://github.com/makar451/MineDock/releases/download/v0.6.2/MineDock-Setup-0.6.2.exe) installs MineDock and adds a shortcut.
-- [Portable ZIP](https://github.com/makar451/MineDock/releases/download/v0.6.2/MineDock-Portable-0.6.2-x64.zip) contains the app. Extract the entire archive before opening `MineDock.exe`.
-- [SHA-256 checksums](https://github.com/makar451/MineDock/releases/download/v0.6.2/SHA256SUMS-0.6.2.txt) let you check a download against the published release.
+- [Windows installer](https://github.com/makar451/MineDock/releases/download/v0.6.3/MineDock-Setup-0.6.3.exe) installs MineDock and adds a shortcut.
+- [Portable ZIP](https://github.com/makar451/MineDock/releases/download/v0.6.3/MineDock-Portable-0.6.3-x64.zip) contains the app. Extract the entire archive before opening `MineDock.exe`.
+- [SHA-256 checksums](https://github.com/makar451/MineDock/releases/download/v0.6.3/SHA256SUMS-0.6.3.txt) let you check a download against the published release.
 
 This build has no publisher signature. Windows may display a warning. Check that your download came from this repository's release. From your Downloads folder in PowerShell, calculate its SHA-256 and compare the result with the corresponding entry in the checksum file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\MineDock-Setup-0.6.2.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\MineDock-Setup-0.6.3.exe
 ```
+
+## New in 0.6.3
+
+Open the [MineDock trash](https://makar451.github.io/MineDock/guide.html#trash) and choose **Delete permanently** next to a server. Check its original path and date, then enter its exact name to confirm. Deleting the folder permanently removes the worlds, mods, settings and backups inside it. Separate backups are preserved. If the folder is already gone, only the entry is removed.
 
 ## Update MineDock
 
